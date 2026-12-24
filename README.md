@@ -30,6 +30,12 @@ A Skill Agent built on the OpenAI Agents SDK, with skill routing, tool execution
 **Anaxa** · Undergraduate thesis  
 A communication library prototype for Attention–Expert disaggregated inference, exploring low-latency RDMA data paths and topology-aware routing.
 
+### Other public repositories
+
+- [**trip-agent**](https://github.com/Jolyndra/trip-agent) — AI travel copilot with DeepSeek trip planning and route maps.
+- [**wx-cli-again**](https://github.com/Jolyndra/wx-cli-again) — WeChat local data CLI for querying, decrypting, and exporting data.
+- [**Jolyndra.github.io**](https://github.com/Jolyndra/Jolyndra.github.io) — Source for my personal website.
+
 ### Research interests
 
 `On-device agents` &nbsp; `Model routing` &nbsp; `KV cache` &nbsp; `LLM serving` &nbsp; `RDMA communication`
