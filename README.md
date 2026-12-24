@@ -30,11 +30,29 @@ A Skill Agent built on the OpenAI Agents SDK, with skill routing, tool execution
 **Anaxa** · Undergraduate thesis  
 A communication library prototype for Attention–Expert disaggregated inference, exploring low-latency RDMA data paths and topology-aware routing.
 
-### Other public repositories
+### All repositories
+
+**Public**
 
 - [**trip-agent**](https://github.com/Jolyndra/trip-agent) — AI travel copilot with DeepSeek trip planning and route maps.
 - [**wx-cli-again**](https://github.com/Jolyndra/wx-cli-again) — WeChat local data CLI for querying, decrypting, and exporting data.
 - [**Jolyndra.github.io**](https://github.com/Jolyndra/Jolyndra.github.io) — Source for my personal website.
+
+**Private**
+
+- [**travel-wallet**](https://github.com/Jolyndra/travel-wallet)
+- [**travel-wallet-data**](https://github.com/Jolyndra/travel-wallet-data)
+- [**distribute-agent-capebench**](https://github.com/Jolyndra/distribute-agent-capebench)
+- [**edge-agent-optimization**](https://github.com/Jolyndra/edge-agent-optimization)
+- [**SoftwareSystemAnalysisandDesign-illumineer**](https://github.com/Jolyndra/SoftwareSystemAnalysisandDesign-illumineer)
+- [**ScientificResearchTraining-GNN**](https://github.com/Jolyndra/ScientificResearchTraining-GNN)
+- [**SoftwareProcess-KnoWeb**](https://github.com/Jolyndra/SoftwareProcess-KnoWeb)
+- [**JAVAEE-teamwork**](https://github.com/Jolyndra/JAVAEE-teamwork)
+- [**GraduationDesign**](https://github.com/Jolyndra/GraduationDesign)
+- [**Compiler**](https://github.com/Jolyndra/Compiler)
+- [**SoftwareEngineeringFundamentals-mmhospital**](https://github.com/Jolyndra/SoftwareEngineeringFundamentals-mmhospital)
+- [**OOP-SanGuo-Crisis**](https://github.com/Jolyndra/OOP-SanGuo-Crisis)
+- [**ProgramingPractice-kunkunrunning**](https://github.com/Jolyndra/ProgramingPractice-kunkunrunning)
 
 ### Research interests
 
