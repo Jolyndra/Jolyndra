@@ -25,6 +25,18 @@ Local execution, cloud fallback, tool retrieval, and predictive prewarming. Eval
 A Skill Agent built on the OpenAI Agents SDK, with skill routing, tool execution, and traceable financial knowledge retrieval.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Jolyndra/trip-agent"><img src="./assets/trip-agent.svg" alt="TripAgent travel planning repository" width="100%"></a>
+<br><br>
+A multi-agent travel planner powered by DeepSeek. Plan daily routes within a budget, lock specific days, and compare revisions before applying them.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Jolyndra/Iteris"><img src="./assets/iteris.svg" alt="Iteris personal archive (private repository)" width="100%"></a>
+<br><br>
+A personal timeline for trips and everyday life. Track tickets, expenses, and journal entries, then revisit the year through maps and summaries.
+</td>
+</tr>
 </table>
 
 **Anaxa** · Undergraduate thesis  
@@ -40,7 +52,7 @@ A communication library prototype for Attention–Expert disaggregated inference
 
 **Private**
 
-- [**travel-wallet**](https://github.com/Jolyndra/travel-wallet)
+- [**Iteris**](https://github.com/Jolyndra/Iteris)
 - [**travel-wallet-data**](https://github.com/Jolyndra/travel-wallet-data)
 - [**distribute-agent-capebench**](https://github.com/Jolyndra/distribute-agent-capebench)
 - [**edge-agent-optimization**](https://github.com/Jolyndra/edge-agent-optimization)
